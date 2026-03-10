@@ -1,0 +1,83 @@
+body{
+    margin-top: 130px;
+    background-image: url('bgg.png');
+    background-size: cover;
+}
+.kotak{
+    width: 960px;
+    height:300px;
+    background-color: pink;
+    position: absolute;
+    left: 270px;
+    top: 400px;
+    border: 3px solid white;
+    overflow-y: auto;
+}
+.judul{
+    position: absolute;
+    top: 200px;
+    left: 660px;
+    
+}
+.judul h1{
+    font-size: 60px;
+    color: black;
+}
+.headerbox{
+    width: 400px;
+    height: 30px;
+    position: absolute;
+    top: 337px;
+    left: 560px;
+
+}
+.headerbox input{
+    width: 100%;
+    height: 100%;
+}
+#nametable {
+    width:100%;
+    border-collapse: collapse;
+}
+th{
+    background-color: #f7b6c2;
+    color: black ;
+}
+
+td{
+    background-color: #fff;
+}
+
+th, td{
+    border: 1px solid #e6a3b0;
+    padding: 8px;
+}
+.hapus{
+    background-color: #ff6b6b;
+    color: white;
+    padding: 5px 10px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.edit{
+    background-color: #4da6ff;
+    color: white;
+    padding: 5px 10px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+.tambah{
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    top: 690px;
+    left: 1120px;
+    cursor: pointer;
+}
+.tombol{
+    display: block;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+}
